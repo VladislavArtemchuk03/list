@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Dinner Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+
+  <body>
+
+   <div class="app-full">
+     
+    <header class="app-header">
+      <h2>CSS dinner shopping list</h2>
+      <p>Let's go to the mall!</p>
+    </header>
+
+    <main class="app-body">
+
+      <form id="form-shopping">
+        <ul class="shopping-list">
+          <li class="shopping-list-item">
+            <label class="list-label">
+              <input type="checkbox" name="items" value="pickles" />
+              <span class="item-name">A lot of pickles</span>
+              <span class="item-desc">for the next lessons about CSS</span>
+            </label>
+          </li>
+
+          <li class="shopping-list-item">
+            <label class="list-label">
+              <input type="checkbox" name="items" value="apples" />
+              <span class="item-name">10 apples</span>
+              <span class="item-desc">for more CSS manipulations</span>
+            </label>
+          </li>
+
+          <li class="shopping-list-item">
+            <label class="list-label">
+              <input type="checkbox" name="items" value="oranges" />
+              <span class="item-name">20 oranges</span>
+              <span class="item-desc">because they are awesome</span>
+            </label>
+          </li>
+
+          <li class="shopping-list-item">
+            <label class="list-label">
+              <input type="checkbox" name="items" value="plates" />
+              <span class="item-name">13 plates</span>
+              <span class="item-desc">hm... they always disappear</span>
+            </label>
+          </li>
+
+          <li class="shopping-list-item">
+            <label class="list-label">
+              <input type="checkbox" name="items" value="bentos" />
+              <span class="item-name">15 bentos</span>
+            </label>
+          </li>
+
+          <li class="shopping-list-item">
+            <label class="list-label">
+              <input type="checkbox" name="items" value="sake" />
+              <span class="item-name">1 bottle of Sake</span>
+              <span class="item-desc">for my friends</span>
+            </label>
+          </li>
+        </ul>
+      </form>
+    </main>
+
+    <footer class="app-footer">
+      <button type="submit" form="shopping-form" class="action-button">Bon appetit:)</button>
+    </footer>
+
+  </div>
+
+  </body>
+</html>
